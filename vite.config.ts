@@ -11,7 +11,7 @@ export default defineConfig(() => {
       tailwindcss(),
       // Copies src/assets into dist/ so root-relative URLs like
       // "/src/assets/images/..." (e.g. generate_image output) still resolve
-      // in production builds. Do not remove.
+      // so they remain available after deployment.
       {
         name: 'copy-unbundled-src-assets',
         apply: 'build',
