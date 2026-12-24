@@ -86,7 +86,7 @@ export function Footer({
                 onClick={() => onNavigate('home')}
                 className="inline-flex items-center gap-1.5 font-display text-2xl font-extrabold tracking-tight text-white"
               >
-                <span>NOIRÉ</span>
+                <span>KAYVORA</span>
                 <Sparkles className="w-5 h-5 text-[#FFC220] fill-[#FFC220]" aria-hidden="true" />
               </button>
               <p className="mt-3 text-xs leading-relaxed text-white/80 max-w-xs">
@@ -255,7 +255,7 @@ export function Footer({
           </div>
 
           <div className="mt-10 pt-6 border-t border-white/15 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-white/75">
-            <span>© {new Date().getFullYear()} NOIRÉ Retail. All rights reserved.</span>
+            <span>© {new Date().getFullYear()} KAYVORA Retail. All rights reserved.</span>
             <span>Prices shown in USD ($) · Live Walmart listings where available · Free delivery $100+</span>
           </div>
         </div>
