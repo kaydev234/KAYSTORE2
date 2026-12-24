@@ -1,0 +1,271 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+
+  /* Modern Superstore Retail Palette (Walmart-inspired) */
+  --color-retail-blue: #0071ce;
+  --color-retail-blue-dark: #004c91;
+  --color-retail-spark: #ffc220;
+  --color-retail-green: #0e7b3f;
+  --color-retail-red: #c81e1e;
+  --color-retail-bg: #f2f4f7;
+  --color-retail-ink: #1d2433;
+  --color-retail-muted: #5a6478;
+  --color-retail-border: #dde2ea;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #f2f4f7;
+    color: #1d2433;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+  }
+
+  button,
+  a {
+    cursor: pointer;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid #0071ce;
+    outline-offset: 2px;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes popFade {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes heroCinemaFadeUp {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 18px, 0);
+    filter: blur(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+    filter: blur(0);
+  }
+}
+
+@keyframes heroImageSettle {
+  from {
+    opacity: 0.45;
+    transform: scale(1.06);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.hero-parallax-stage {
+  --hero-img-y: 0px;
+  --hero-copy-y: 0px;
+}
+
+.hero-parallax-cover {
+  transform: translate3d(0, var(--hero-img-y, 0px), 0) scale(1.09);
+  will-change: transform;
+}
+
+.hero-parallax-contain {
+  transform: translate3d(0, calc(var(--hero-img-y, 0px) * 0.58), 0) scale(1.03);
+  will-change: transform;
+}
+
+.hero-parallax-copy {
+  transform: translate3d(0, var(--hero-copy-y, 0px), 0);
+  will-change: transform;
+}
+
+.hero-img-enter {
+  animation: heroImageSettle 0.85s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.hero-fade-badge {
+  animation: heroCinemaFadeUp 0.62s cubic-bezier(0.22, 1, 0.36, 1) 0.04s both;
+}
+
+.hero-fade-title {
+  animation: heroCinemaFadeUp 0.72s cubic-bezier(0.22, 1, 0.36, 1) 0.12s both;
+}
+
+.hero-fade-subtitle {
+  animation: heroCinemaFadeUp 0.72s cubic-bezier(0.22, 1, 0.36, 1) 0.22s both;
+}
+
+.hero-fade-price {
+  animation: heroCinemaFadeUp 0.68s cubic-bezier(0.22, 1, 0.36, 1) 0.3s both;
+}
+
+.hero-fade-cta {
+  animation: heroCinemaFadeUp 0.68s cubic-bezier(0.22, 1, 0.36, 1) 0.38s both;
+}
+
+.animate-drawer-in {
+  animation: slideInRight 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-pop-in {
+  animation: popFade 0.22s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Dual-handle price range slider */
+.price-range-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  pointer-events: none;
+}
+
+.price-range-slider::-webkit-slider-runnable-track {
+  height: 6px;
+  background: transparent;
+}
+
+.price-range-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  pointer-events: auto;
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: #ffffff;
+  border: 2.5px solid #0071ce;
+  box-shadow: 0 1px 4px rgba(29, 36, 51, 0.22);
+  margin-top: -6px;
+  cursor: grab;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+}
+
+.price-range-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 0 4px rgba(0, 113, 206, 0.16);
+}
+
+.price-range-slider::-webkit-slider-thumb:active {
+  cursor: grabbing;
+  background: #0071ce;
+  box-shadow: 0 0 0 5px rgba(0, 113, 206, 0.22);
+}
+
+.price-range-slider::-moz-range-track {
+  height: 6px;
+  background: transparent;
+}
+
+.price-range-slider::-moz-range-thumb {
+  pointer-events: auto;
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: #ffffff;
+  border: 2.5px solid #0071ce;
+  box-shadow: 0 1px 4px rgba(29, 36, 51, 0.22);
+  cursor: grab;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+}
+
+.price-range-slider::-moz-range-thumb:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 0 4px rgba(0, 113, 206, 0.16);
+}
+
+.price-range-slider:focus-visible {
+  outline: none;
+}
+
+.price-range-slider:focus-visible::-webkit-slider-thumb {
+  box-shadow: 0 0 0 4px rgba(0, 113, 206, 0.35);
+}
+
+.price-range-slider:focus-visible::-moz-range-thumb {
+  box-shadow: 0 0 0 4px rgba(0, 113, 206, 0.35);
+}
+
+@keyframes trackingPulseRing {
+  0% {
+    box-shadow: 0 0 0 0 rgba(0, 113, 206, 0.45);
+  }
+  70% {
+    box-shadow: 0 0 0 7px rgba(0, 113, 206, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(0, 113, 206, 0);
+  }
+}
+
+.tracking-active-ring {
+  animation: trackingPulseRing 1.9s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-drawer-in,
+  .animate-pop-in,
+  .hero-img-enter,
+  .hero-fade-badge,
+  .hero-fade-title,
+  .hero-fade-subtitle,
+  .hero-fade-price,
+  .hero-fade-cta,
+  .tracking-active-ring {
+    animation: none !important;
+  }
+  .hero-parallax-cover,
+  .hero-parallax-contain,
+  .hero-parallax-copy {
+    transform: none !important;
+    will-change: auto;
+  }
+}
