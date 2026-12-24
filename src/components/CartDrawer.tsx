@@ -253,7 +253,7 @@ export function CartDrawer({
     }
   }, [open, activeTab, initialStep, items.length]);
 
-  // Live 1s clock tick for smooth real-time order tracking progress & ETA countdown
+  // Update the tracking countdown every second
   const [now, setNow] = useState(Date.now());
   const [expandedOrderIds, setExpandedOrderIds] = useState<Record<string, boolean>>({});
   useEffect(() => {
