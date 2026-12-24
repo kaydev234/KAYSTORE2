@@ -122,7 +122,7 @@ export function DailyDealsSection({
     return () => window.clearInterval(interval);
   }, []);
 
-  // Three staggered live expiring wave timers
+  // Stagger the deal expiration timers
   const flashWave = useMemo(() => getCycleRemaining(nowMs, 3, 25), [nowMs]);
   const dailyWave = useMemo(() => getCycleRemaining(nowMs, 12, 0), [nowMs]);
   const rollbackWave = useMemo(() => getCycleRemaining(nowMs, 24, 180), [nowMs]);
