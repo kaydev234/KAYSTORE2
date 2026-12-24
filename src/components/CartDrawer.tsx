@@ -96,7 +96,7 @@ const DELIVERY_STAGES: TrackingStage[] = [
     shortLabel: 'Delivered',
     unlockSec: 80,
     icon: PackageCheck,
-    getMessage: (city) => `Delivered to ${city}. Thank you for shopping with NOIRÉ!`,
+    getMessage: (city) => `Delivered to ${city}. Thank you for shopping with KAYVORA!`,
   },
 ];
 
@@ -307,7 +307,7 @@ export function CartDrawer({
       setPromoFeedback(`Applied: ${PROMO_CODES[code].label}`);
       setPromoInput('');
     } else {
-      setPromoFeedback('Invalid code. Try SAVE10, NOIRE10, or FREESHIP.');
+      setPromoFeedback('Invalid code. Try SAVE10, KAYVORA10, or FREESHIP.');
     }
   };
 
