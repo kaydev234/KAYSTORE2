@@ -418,9 +418,9 @@ export function Header({
             type="button"
             onClick={() => onNavigate('home')}
             className="inline-flex items-center gap-1.5 font-display text-xl md:text-2xl font-extrabold tracking-tight text-white hover:bg-[#004C91]/60 px-2.5 py-2 rounded-full transition-colors shrink-0"
-            aria-label="NOIRÉ Home"
+            aria-label="KAYVORA Home"
           >
-            <span>NOIRÉ</span>
+            <span>KAYVORA</span>
             <Sparkles className="w-5 h-5 text-[#FFC220] fill-[#FFC220]" aria-hidden="true" />
           </button>
 
@@ -491,7 +491,7 @@ export function Header({
                     ? 'Listening… speak a product name'
                     : 'Search ANY product (phones, perfume, sofa, food, shoes, laptops...)'
                 }
-                aria-label="Search everything at NOIRÉ"
+                aria-label="Search everything at KAYVORA"
                 className={`w-full h-10 md:h-11 pl-4 md:pl-5 pr-28 md:pr-32 rounded-full bg-white text-[#1D2433] placeholder:text-[#5A6478] text-sm font-medium shadow-inner focus:outline-none focus:ring-2 ${
                   isListening ? 'ring-2 ring-[#C81E1E]' : 'focus:ring-[#FFC220]'
                 }`}
