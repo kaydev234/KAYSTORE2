@@ -121,7 +121,7 @@ const HERO_SLIDES: HeroSlide[] = [
 
 function getFlashDropRemaining(): { hrs: string; mins: string; secs: string } {
   const now = new Date();
-  // Rolling 12-hour flash sale cycle synced to clock time so timer always runs live
+  // Rotate the featured sale every 12 hours
   const cycleMs = 12 * 60 * 60 * 1000;
   const elapsed = now.getTime() % cycleMs;
   const remaining = Math.max(0, cycleMs - elapsed);
