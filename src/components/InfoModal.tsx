@@ -36,7 +36,7 @@ const CONTENT: Record<
     sections: [
       {
         heading: 'How We Use Your Info',
-        body: 'NOIRÉ collects only the information needed to fulfill orders, process returns, track deliveries, and send deal alerts if you opt in.',
+        body: 'KAYVORA collects only the information needed to fulfill orders, process returns, track deliveries, and send deal alerts if you opt in.',
       },
       {
         heading: 'Local Browser Storage',
@@ -62,7 +62,7 @@ const CONTENT: Record<
       },
       {
         heading: 'Pricing & Promo Codes',
-        body: 'All prices are displayed in US Dollars ($) matching live Walmart pricing for Walmart catalog items. One promo code (such as SAVE10, NOIRE10, or FREESHIP) may be applied per order.',
+        body: 'All prices are displayed in US Dollars ($) matching live Walmart pricing for Walmart catalog items. One promo code (such as SAVE10, KAYVORA10, or FREESHIP) may be applied per order.',
       },
     ],
   },
@@ -72,7 +72,7 @@ const CONTENT: Record<
     sections: [
       {
         heading: 'Contact Our Team',
-        body: 'Our support specialists are available Monday through Saturday, 09:00–19:00 CET at support@noire.com for order help, exchanges, and sizing questions.',
+        body: 'Our support specialists are available Monday through Saturday, 09:00–19:00 CET at support@kayvora.com for order help, exchanges, and sizing questions.',
       },
       {
         heading: 'Size & Fit Help',
