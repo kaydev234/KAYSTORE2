@@ -97,7 +97,7 @@ export function CatalogSection({
   const [dealsToggle, setDealsToggle] = useState(dealsOnlyMode);
   const [mobileFiltersOpen, setMobileFiltersOpen] = useState(false);
 
-  // Dynamic price ceiling computed from active product set so slider always spans real prices
+  // Set the slider range from the current products
   const priceBounds = useMemo(() => {
     const prices = products.map((p) => p.price).filter((n) => Number.isFinite(n) && n > 0);
     const highest = prices.length > 0 ? Math.max(...prices) : 1000;
