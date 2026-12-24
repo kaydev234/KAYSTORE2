@@ -155,7 +155,7 @@ export default function App() {
     }
   }, [liveProducts]);
 
-  // Preload diverse public API products on startup so shoppers can browse beyond fashion immediately
+  // Load initial products from public sources
   useEffect(() => {
     let active = true;
     fetchTrendingLiveCatalog().then(({ products: apiProducts, reviews: apiReviews }) => {
@@ -176,7 +176,7 @@ export default function App() {
     };
   }, []);
 
-  // Debounced real-time global API search (zero API key required)
+  // Debounced product search
   useEffect(() => {
     const q = searchQuery.trim();
     if (q.length < 2) {
@@ -215,7 +215,7 @@ export default function App() {
     };
   }, [searchQuery]);
 
-  // Unified catalog prioritizing live Walmart results first, then curated + open public items
+  // Combine live results with the local catalog
   const allProducts = useMemo(() => {
     const liveList = Object.values(liveProducts);
     if (liveList.length === 0) return PRODUCTS;
