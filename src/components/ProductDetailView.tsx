@@ -369,7 +369,7 @@ export function ProductDetailView({
             <div>
               <div className="flex items-center justify-between gap-2 text-xs text-[#5A6478]">
                 <span className="font-bold text-[#0071CE]">
-                  {product.brand ?? 'NOIRÉ'}
+                  {product.brand ?? 'KAYVORA'}
                 </span>
                 <span className="tabular-nums">SKU: {product.sku}</span>
               </div>
@@ -769,7 +769,7 @@ export function ProductDetailView({
             <div className="pt-4 border-t border-[#F2F4F7] space-y-2 text-[11px] text-[#5A6478]">
               <div className="flex items-center gap-2">
                 <ShieldCheck className="w-3.5 h-3.5 text-[#0071CE] shrink-0" />
-                <span>Sold and shipped by <strong className="text-[#1D2433]">NOIRÉ</strong></span>
+                <span>Sold and shipped by <strong className="text-[#1D2433]">KAYVORA</strong></span>
               </div>
               <div className="flex items-center gap-2">
                 <RotateCcw className="w-3.5 h-3.5 text-[#0E7B3F] shrink-0" />
