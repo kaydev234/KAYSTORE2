@@ -10,7 +10,7 @@ const __dirname = path.dirname(__filename);
 const PORT = Number(process.env.PORT) || 3000;
 const IS_PROD = process.env.NODE_ENV === 'production';
 
-// In-memory cache saves monthly SerpApi quota (1-hour TTL for searches, 12-hour for featured)
+// Cache API responses to reduce external requests
 interface CacheEntry<T> {
   expiresAt: number;
   data: T;
