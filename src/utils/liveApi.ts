@@ -738,7 +738,7 @@ export async function searchLiveCatalog(
     }
   };
 
-  // Real Walmart live results take top priority!
+  // Add Walmart results first.
   if (walmartRes.status === 'fulfilled') {
     for (const p of walmartRes.value) pushUnique(p);
   }
@@ -770,7 +770,7 @@ export async function searchLiveCatalog(
 }
 
 /**
- * Loads featured live Walmart products (cached 12h server-side) alongside the full open catalog.
+ * Load featured Walmart products and the public catalog.
  */
 export async function fetchTrendingLiveCatalog(): Promise<LiveSearchResult> {
   if (cachedBrowse) return cachedBrowse;
@@ -792,7 +792,7 @@ export async function fetchTrendingLiveCatalog(): Promise<LiveSearchResult> {
     const seen = new Set<string>();
     const reviews: Record<string, ProductReview[]> = {};
 
-    // Put real Walmart featured products first!
+    // Add featured Walmart products first.
     if (walmartRes.status === 'fulfilled') {
       for (const p of walmartRes.value) {
         if (!seen.has(p.id)) {
